@@ -49,23 +49,27 @@ mpv *
 ## 🎼 Tracklist
 
 ```
-Kali_Linux_Dreaming.mp3
-Mixing_Exploits.mp3
-CommandLine_Love.mp3
-Take_The_Red_Pill.mp3
-Black_Hat_Hacker.mp3
-I_Wanna_Be_a_Hacker.mp3
-In_Love_With_Linux.mp3
-Cant_Stop_Wont_Stop.mp3
-Its_Cold_Outside.mp3
-No_Backup_Plan.mp3
-I_Did_It_All_Alone.mp3
-Feeling_So_Fresh.mp3
 Audit_The_Self.mp3
-Mixing_Exploits_II.mp3
+Black_Hat_Hacker.mp3
+Cant_Stop_Wont_Stop.mp3
+CommandLine_Love.mp3
+Feeling_So_Fresh.mp3
+Ghost_In_The_Signal.mp3
+Hacked.mp3
+Did_It_All_Alone.mp3
+I_Wanna_Be_Hacker.mp3
+In_Love_With_Linux.mp3
+Its_Cold_Outside.mp3
+Kali_Linux_Dreaming.mp3
 Kali_Linux_Dreaming_II.mp3
-sudo.mp3
+Linux_Sunshine.mp3
+Mixing_Exploits.mp3
+Mixing_Exploits_II.mp3
+No_Backup_Plan.mp3
 Success_Story.mp3
+Take_The_Red_Pill.mp3
+Terminal_Light.mp3
+sudo.mp3
 ```
 
 ---
